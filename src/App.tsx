@@ -4,7 +4,7 @@ import Profile from "./components/Profile";
 
 function App() {
   return (
-    <div className="bg-linear-to-tl from-indigo-600 to-indigo-900 font-sans min-h-screen flex flex-col gap-5 items-center justify-center px-5">
+    <div className="bg-linear-to-tl from-indigo-600 to-indigo-900 font-sans min-h-screen flex flex-col gap-5 items-center justify-center p-5">
       <Profile />
       <div className="w-full flex flex-col items-center gap-3">
         <Link
